@@ -7,4 +7,6 @@ All commands go into the userInputQueue which are then handled in the main loop.
 * create thread (int): creates <int> number of threads
 * count threads: returns the number of active threads
 * stop thread (int): stops <int> number of threads
+* join: command to join the peer community, if already in the community says so
+* leave: command to leave the peer community, if not in the community says so
 * ((anything else)): prints an error message
