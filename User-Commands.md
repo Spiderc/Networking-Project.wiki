@@ -9,4 +9,5 @@ All commands go into the userInputQueue which are then handled in the main loop.
 * stop thread (int): stops <int> number of threads
 * join: command to join the peer community, if already in the community says so
 * leave: command to leave the peer community, if not in the community says so
+* exit: quits the program
 * ((anything else)): prints an error message
