@@ -2,6 +2,7 @@
 
 All commands go into the userInputQueue which are then handled in the main loop.
 
+* find (string): asks the peer community for a list of resources with the string
 * help: prints out all commands with a short description
 * query (string): queries the peer community for the string
 * createThread (int): creates <int> number of threads
